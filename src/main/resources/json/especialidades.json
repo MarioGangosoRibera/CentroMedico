@@ -1,0 +1,53 @@
+[
+  {
+    "idEspecialidad": 1,
+    "nombreEspecialidad": "Cirujía"
+
+  },
+  {
+    "idEspecialidad": 2,
+    "nombreEspecialidad": "Neurología"
+
+  },
+  {
+    "idEspecialidad": 3,
+    "nombreEspecialidad": "Nefrología"
+
+  },
+  {
+    "idEspecialidad": 4,
+    "nombreEspecialidad": "Digestivo"
+
+  },
+  {
+    "idEspecialidad": 5,
+    "nombreEspecialidad": "Unidad de dolor"
+
+  },
+  {
+    "idEspecialidad": 6,
+    "nombreEspecialidad": "Neumología"
+
+  },
+  {
+    "idEspecialidad": 7,
+    "nombreEspecialidad": "Cardiología"
+
+  },
+  {
+    "idEspecialidad": 8,
+    "nombreEspecialidad": "Pediatría"
+
+  },
+  {
+    "idEspecialidad": 9,
+    "nombreEspecialidad": "Oftalmología"
+
+  },
+  {
+    "idEspecialidad": 10,
+    "nombreEspecialidad": "Radiología"
+
+  }
+
+]
